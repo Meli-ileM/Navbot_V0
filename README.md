@@ -11,6 +11,8 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat&logo=leaflet&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat&logo=ros&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
 🇬🇧 [English](#-english) · 🇫🇷 [Français](#-français)
@@ -25,6 +27,14 @@
 >
 > 🇬🇧 Online demo version with mock data, no installation needed.
 
+## 🤖 Version intégrée aux robots / Robot-integrated version
+
+👉 **[woulfric/servreur_navbot](https://github.com/woulfric/servreur_navbot)**
+
+> 🇫🇷 L'interface React a été intégrée au serveur NavBot relié aux robots TurtleBot (Node.js / Express, MongoDB, MQTT, ROS 2 Humble) : cartographie, missions autonomes, flux vidéo et télécommande. Mes contributions directes y figurent (commits de mars 2026).
+>
+> 🇬🇧 The React interface was integrated into the NavBot server connected to TurtleBot robots (Node.js / Express, MongoDB, MQTT, ROS 2 Humble): mapping, autonomous missions, video stream and remote control. My direct contributions are in the history (March 2026 commits).
+
 ---
 
 ## 🇬🇧 English
@@ -33,7 +43,7 @@
 NavBot is the web interface of an autonomous navigation system for mobile robots. It lets operators supervise their robots, view maps, plan missions and follow the robots' history in real time.
 🎓 University project (2025 – 2026), built in a team with a supervisor and an internal university client.
 
-🤝 Team: [Meli-ileM](https://github.com/Meli-ileM) (frontend) · [Amirahamdi-201](https://github.com/Amirahamdi-201) (Next.js web app & backend)
+🤝 Team: [Meli-ileM](https://github.com/Meli-ileM) (frontend) · [woulfric](https://github.com/woulfric) (robot server, MQTT / ROS 2)
 
 ### ✨ Features
 - 📊 Dashboard with the robots' status
@@ -74,7 +84,7 @@ cd app_web && npm install && npm run dev       # http://localhost:3000
 NavBot est l'interface web d'un système de navigation autonome pour robots mobiles. Elle permet de superviser les robots, consulter les cartes, planifier des missions et suivre l'historique des trajets en temps réel.
 🎓 Projet universitaire (2025 – 2026), réalisé en équipe avec un encadrant et un client universitaire interne.
 
-🤝 Équipe : [Meli-ileM](https://github.com/Meli-ileM) (frontend) · [Amirahamdi-201](https://github.com/Amirahamdi-201) (application web Next.js et backend)
+🤝 Équipe : [Meli-ileM](https://github.com/Meli-ileM) (frontend) · [woulfric](https://github.com/woulfric) (serveur robots, MQTT / ROS 2)
 
 ### ✨ Fonctionnalités
 - 📊 Tableau de bord avec l'état des robots
